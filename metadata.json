@@ -1,0 +1,6 @@
+{
+  "name": "Library Management System",
+  "description": "A complete, responsive library management system for schools, colleges, and universities with role-based dashboards for students, librarians, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
